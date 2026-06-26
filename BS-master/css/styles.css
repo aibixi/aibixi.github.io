@@ -11107,26 +11107,4 @@ footer.footer .social-link:hover {
   line-height: 7.5rem;
   font-size: 2.25rem;
   box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.1);
-  .scroll-container {
-    display: flex;          /* 讓項目橫向排列 */
-    overflow-x: auto;       /* 允許橫向卷軸出現 */
-    overflow-y: hidden;     /* 隱藏垂直卷軸 */
-    white-space: nowrap;    /* 強制文字不換行 */
-    gap: 15px;              /* 項目之間的間距 */
-    padding: 15px;
-    width: 100%;            /* 設定容器寬度 */
-  }
-
-  .image-scroll-container {
-    display: flex;          /* 讓圖片一列橫向排列 */
-    overflow-x: auto;       /* 超過寬度時，自動顯示橫向卷軸 */
-    overflow-y: hidden;     /* 隱藏垂直卷軸 */
-    gap: 16px;              /* 圖片與圖片之間的間距 */
-    padding: 10px;          /* 留出上下左右的邊距，避免陰影或邊框被切到 */
-    width: 100%;            /* 滿版寬度 */
-    box-sizing: border-box;
-  }
-
-
-
 }
